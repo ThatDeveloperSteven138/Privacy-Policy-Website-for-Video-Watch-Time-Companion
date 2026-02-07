@@ -1,0 +1,208 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy - Video Watch Time Companion</title>
+  <style>
+    :root{
+      --bg:#ffffff;
+      --text:#2f2f2f;      /* deep gray, not pure black */
+      --muted:#4a4a4a;
+    }
+    html,body{height:100%;}
+    body{
+      margin:0;
+      background:var(--bg);
+      color:var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, "Noto Sans", "Liberation Sans", sans-serif;
+      font-size: 13px;      /* slightly small */
+      line-height: 1.35;    /* slightly tight */
+    }
+    .top-space{
+      height: 92px;         /* large top whitespace */
+    }
+    h1{
+      margin: 0 16px 18px 16px;
+      text-align:center;
+      font-size: 20px;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+    }
+    .container{
+      max-width: 720px;     /* narrower text column */
+      margin: 0 auto;
+      padding: 0 18px 80px 18px;
+      text-align:left;
+    }
+    .meta{
+      margin: 0 0 18px 0;
+      color: var(--muted);
+    }
+    .sec-title{
+      font-weight: 700;     /* bold section title emphasis */
+    }
+    p{margin: 10px 0;}
+    .num{white-space:nowrap;}
+    ul{
+      margin: 8px 0 10px 18px;
+      padding: 0;
+    }
+    li{margin: 6px 0;}
+    .abc{
+      list-style: none;
+      margin-left: 18px;
+    }
+    .abc li::before{
+      content: "(" attr(data-k) ") ";
+      font-weight: 600;
+    }
+    a{color: inherit; text-decoration: underline;}
+  </style>
+</head>
+<body>
+  <div class="top-space"></div>
+
+  <h1>Privacy Policy</h1>
+
+  <div class="container">
+    <p class="meta">
+      Extension: <strong>Video Watch Time Companion</strong><br />
+      Effective date: <strong>2026-02-07</strong><br />
+    </p>
+
+    <p><span class="num">1.</span> <span class="sec-title">Privacy Policy</span></p>
+    <p>
+      This Privacy Policy explains how the Chrome extension “Video Watch Time Companion” (the “Extension”)
+      handles data when you install and use it. The Extension is designed to display an on-page timer/character
+      overlay and help you track video watch time and break reminders.
+    </p>
+
+    <p><span class="num">1.1</span> <span class="sec-title">Scope</span></p>
+    <p>
+      This Privacy Policy applies only to the Extension. It does not cover any third-party websites you visit
+      (e.g., video platforms). Those sites have their own privacy policies.
+    </p>
+
+    <p><span class="num">1.2</span> <span class="sec-title">Key Principles</span></p>
+    <ul class="abc">
+      <li data-k="a">The Extension does not require you to create an account.</li>
+      <li data-k="b">The Extension stores settings locally using Chrome storage.</li>
+      <li data-k="c">The Extension does not sell personal data and does not share personal data with third parties.</li>
+    </ul>
+
+    <p><span class="num">2.</span> <span class="sec-title">Categories of Data Collected, Used, and Stored</span></p>
+
+    <p><span class="num">2.1</span> <span class="sec-title">Data the Extension Stores Locally (on Your Device)</span></p>
+    <p>
+      The Extension stores the following types of information locally using <em>chrome.storage</em> to provide
+      its functionality and remember your preferences:
+    </p>
+    <ul class="abc">
+      <li data-k="a">User preferences and UI settings (e.g., selected character, overlay position/size, enabled features).</li>
+      <li data-k="b">Timer and break reminder configuration (e.g., interval, enable/disable state, last reminder time).</li>
+      <li data-k="c">Watch-time counters or session state needed to display timing information.</li>
+    </ul>
+    <p>
+      This locally stored information is used only to operate the Extension and persist your settings. It is not
+      used for advertising or profiling.
+    </p>
+
+    <p><span class="num">2.2</span> <span class="sec-title">Information the Extension Does Not Collect</span></p>
+    <p>
+      The Extension is not designed to collect or transmit the following:
+    </p>
+    <ul class="abc">
+      <li data-k="a">Your name, email address (unless you choose to contact us).</li>
+      <li data-k="b">Payment information or financial identifiers.</li>
+      <li data-k="c">Precise location information.</li>
+      <li data-k="d">Sensitive personal information (as defined by applicable law).</li>
+    </ul>
+
+    <p><span class="num">3.</span> <span class="sec-title">How the Extension Works (Permissions and Website Access)</span></p>
+
+    <p><span class="num">3.1</span> <span class="sec-title">Chrome Permissions</span></p>
+    <p>
+      The Extension requests the following Chrome permission(s) to function:
+    </p>
+    <ul class="abc">
+      <li data-k="a"><strong>storage</strong>: to save your settings locally (e.g., break interval, overlay configuration).</li>
+    </ul>
+
+    <p><span class="num">3.2</span> <span class="sec-title">Host Access (“All Sites”)</span></p>
+    <p>
+      The Extension may run on websites you visit because it needs to detect video elements and display the overlay.
+      Depending on your installed version and configuration, the Extension may have host access on:
+    </p>
+    <ul class="abc">
+      <li data-k="a"><strong>All websites</strong> (e.g., “&lt;all_urls&gt;”) to support multiple video platforms.</li>
+    </ul>
+    <p>
+      Host access allows the Extension to read and modify the content of the pages where it runs for the sole purpose
+      of providing the on-page overlay and timing features. The Extension is not intended to read unrelated page content.
+    </p>
+
+    <p><span class="num">4.</span> <span class="sec-title">Data Sharing and Disclosure</span></p>
+
+    <p><span class="num">4.1</span> <span class="sec-title">No Sale of Data</span></p>
+    <p>
+      The Extension does not sell personal data.
+    </p>
+
+    <p><span class="num">4.2</span> <span class="sec-title">No Third-Party Sharing</span></p>
+    <p>
+      The Extension does not share your personal data with third parties. The Extension is not designed to transmit
+      your locally stored settings or watch-time information to external servers.
+    </p>
+
+    <p><span class="num">4.3</span> <span class="sec-title">Legal Requirements</span></p>
+    <p>
+      If we are legally required to respond to valid requests (e.g., court orders), we may disclose information
+      that we are required to disclose. Since the Extension is designed not to collect personal data, such disclosures
+      are generally limited to communications you initiate (e.g., email support requests).
+    </p>
+
+    <p><span class="num">5.</span> <span class="sec-title">Data Retention and Deletion</span></p>
+
+    <p><span class="num">5.1</span> <span class="sec-title">Retention</span></p>
+    <p>
+      Locally stored settings persist until you change them, clear your browser’s extension/site data, or uninstall
+      the Extension.
+    </p>
+
+    <p><span class="num">5.2</span> <span class="sec-title">Deletion</span></p>
+    <p>
+      You can delete the Extension’s locally stored data by uninstalling the Extension. In many cases, clearing
+      browser data may also remove extension-related storage.
+    </p>
+
+    <p><span class="num">6.</span> <span class="sec-title">Security</span></p>
+    <p>
+      The Extension stores settings using Chrome’s extension storage mechanisms. While no software can guarantee
+      absolute security, we aim to minimize data handling by keeping settings local and avoiding external transmission.
+    </p>
+
+    <p><span class="num">7.</span> <span class="sec-title">Children’s Privacy</span></p>
+    <p>
+      The Extension is not intended to collect personal information from children. If you believe a child has provided
+      personal information by contacting us, please email us so we can address it.
+    </p>
+
+    <p><span class="num">8.</span> <span class="sec-title">Changes to This Privacy Policy</span></p>
+
+    <p><span class="num">8.1</span> <span class="sec-title">Updates</span></p>
+    <p>
+      We may update this Privacy Policy from time to time. We will revise the Effective date at the top when changes
+      are made. Material changes will be reflected on this page.
+    </p>
+
+    <p><span class="num">9.</span> <span class="sec-title">Contact</span></p>
+    <p>
+      If you have questions about this Privacy Policy, contact:
+      <a href="mailto:ThatDeveloperSteven138@gmail.com">ThatDeveloperSteven138@gmail.com</a>
+    </p>
+  </div>
+</body>
+</html>
+```
